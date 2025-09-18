@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Tab Time Tracker</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 10px; width: 340px; }
+    h2 { margin-top: 0; }
+    ul { padding-left: 20px; max-height: 300px; overflow:auto; }
+    li { margin-bottom: 6px; }
+    .domain { font-weight: 600; }
+    #controls { margin-top: 8px; }
+    button { padding:6px 10px; }
+  </style>
+</head>
+<body>
+  <h2>Time spent on sites</h2>
+  <ul id="timeList"></ul>
+
+  <div id="controls">
+    <button id="resetBtn">Reset Data</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
